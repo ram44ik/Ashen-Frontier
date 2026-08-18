@@ -1,0 +1,180 @@
+{
+  "ui": {
+    "pause": {
+      "title": "Game Paused",
+      "resume": "Resume",
+      "language": "Language",
+      "clear_save": "Clear Save"
+    },
+    "inventory": {
+      "title": "Inventory",
+      "close": "Close",
+      "empty": "Empty"
+    },
+    "tutorial": {
+      "line1": "Hold and drag to move.",
+      "line2": "Tap interactable objects.",
+      "line3": "Find the exit.",
+      "got_it": "GOT IT",
+      "title": "Ashen Frontier"
+    },
+    "chapter": {
+      "title": "Chapter 01 Complete",
+      "message": "The relay is online. The frontier can hear you again.",
+      "quests_completed": "Quests Completed:",
+      "total_resources": "Total Resources: {amount}",
+      "continue": "Continue"
+    },
+    "qty": "(Qty: {amount})",
+    "settings": {
+      "title": "SETTINGS",
+      "mute": "MUTE AUDIO",
+      "unmute": "UNMUTE AUDIO",
+      "clear": "CLEAR SAVE DATA",
+      "back": "BACK",
+      "cleared": "Save data cleared!"
+    },
+    "main_menu": {
+      "play": "Play",
+      "settings": "Settings",
+      "title1": "Ashen Frontier:",
+      "title2": "Expedition"
+    },
+    "hud": {
+      "resources": "Resources: {amount}",
+      "hp": "HP",
+      "ep": "EP",
+      "loading": "Loading Zone..."
+    },
+    "action": {
+      "investigate": "Investigate",
+      "collect": "Collect",
+      "zone_locked": "Zone Locked",
+      "enter_soon": "Enter (Coming Soon)",
+      "use": "Use",
+      "finish": "Finish",
+      "continue": "Continue",
+      "close": "Close"
+    },
+    "desc": {
+      "default": "An interesting object.",
+      "resource": "Contains valuable crafting materials.",
+      "exit": "The path forward is blocked.",
+      "shelter": "Looks abandoned, but safe."
+    }
+  },
+  "items": {
+    "scrap_metal": {
+      "name": "Scrap Metal",
+      "desc": "Rusted but useful parts."
+    },
+    "water_bottle": {
+      "name": "Water Bottle",
+      "desc": "Clean drinking water."
+    },
+    "old_battery": {
+      "name": "Old Battery",
+      "desc": "Might still hold a charge."
+    },
+    "dry_food": {
+      "name": "Dry Food",
+      "desc": "Restores energy."
+    },
+    "medical_kit": {
+      "name": "Medical Kit",
+      "desc": "Restores health."
+    },
+    "sealed_document": {
+      "name": "Sealed Document",
+      "desc": "Old world intel."
+    }
+  },
+  "quests": {
+    "relay_recovery": {
+      "title": "Relay Recovery",
+      "desc": "Find one old_battery to repair the relay station."
+    },
+    "relay_station_repair": {
+      "title": "The Relay Station"
+    }
+  },
+  "dialogue": {
+    "mara": {
+      "intro": "Hey. I haven't seen you around here before. I'm Mara.",
+      "intro_choice1": "Who are you?",
+      "intro_choice2": "Just passing through.",
+      "missing_scrap": "You look unarmed. Find some Scrap Metal in this sector. You might need it.",
+      "missing_scrap_choice1": "I'll look around.",
+      "missing_scrap_choice2": "I don't need help.",
+      "quest_complete": "You found some! It's not much, but it's a start. Keep your eyes open.",
+      "quest_complete_choice1": "Thanks.",
+      "quest_complete_choice2": "Whatever.",
+      "repeat": "Stay sharp out there.",
+      "can_i_help": "Can I help?",
+      "node7A": "Then start with the abandoned yard. Look for anything that still holds a charge.",
+      "node7B": "Take what you need, but do not stay outside after dark.",
+      "node8": "Return when you find something useful.",
+      "quest_offer": "I need an old battery to restore the system. Can you find one?",
+      "quest_accept": "I'll find one.",
+      "quest_decline": "Not right now.",
+      "quest_accepted": "Thank you. Check the abandoned areas.",
+      "quest_progress": "Have you found an old battery yet?",
+      "quest_turnin": "You found one! The relay will run again. Here's your reward.",
+      "quest_completed": "The relay is running smoothly now."
+    },
+    "terminal": {
+      "offline": "SYSTEM OFFLINE. Repair generator and antenna.",
+      "offline_accept": "Initialize Repair Protocol",
+      "ready": "SYSTEM ONLINE. All systems functional.",
+      "ready_complete": "Complete Procedure",
+      "completed": "The relay is online. The frontier can hear you again.",
+      "diagnostic": "DIAGNOSTIC:\nGenerator: {generator}\nBattery: {battery}\nAntenna: {antenna}",
+      "ok": "OK",
+      "err": "ERR"
+    },
+    "generator": {
+      "broken": "It's a broken generator.",
+      "inspect": "The generator requires a jumpstart and a new battery for the antenna.",
+      "inspect_action": "Inspect and clear debris",
+      "ready": "Generator is cleared and ready."
+    },
+    "antenna": {
+      "unresponsive": "The antenna is unresponsive.",
+      "transmitting": "The antenna is transmitting.",
+      "no_power": "No power from the generator.",
+      "needs_battery": "Needs an old battery to power up.",
+      "insert": "Insert battery and align the dish?",
+      "insert_action": "Insert Battery & Activate"
+    }
+  },
+  "feedback": {
+    "locked_sector_01": "Sector 01 exit is locked.",
+    "collected": "Collected {amount}x {item}",
+    "health_full": "Health is already full.",
+    "energy_full": "Energy is already full.",
+    "inventory_full": "Inventory is full.",
+    "used_item": "Used {item}."
+  },
+  "zones": {
+    "sector_01": {
+      "title": "Sector 01: Abandoned Yard"
+    },
+    "sector_02": {
+      "title": "Sector 02: Silent Relay Station"
+    }
+  },
+  "objects": {
+    "shelter": "Abandoned Shelter",
+    "zone_exit": "Zone Exit",
+    "relay_station": "Relay Station",
+    "return_exit": "Return to Sector 01",
+    "relay_terminal": "Relay Terminal",
+    "backup_generator": "Backup Generator",
+    "dish_antenna": "Dish Antenna",
+    "mara": "Mara",
+    "player": "Player",
+    "terminal": "Terminal",
+    "generator": "Generator",
+    "antenna": "Antenna"
+  }
+}

@@ -1,0 +1,15 @@
+Build Identifier: AshenFrontier-1.0.0-rc1
+Date: 2026-08-18
+saveSchemaVersion: 2
+Supported languages: English (en), Russian (ru)
+SDK mode: Yandex Games SDK (Async Queue, Rate-Limited, Lifecycle Aware)
+Known limitations: 
+- Node.js tests fallback to string length instead of Blob for 200KB payload check.
+- Audio context requires user interaction to resume if paused in background (browser restriction).
+Test summary: 
+- HTML Integrity (No duplicate scripts, proper SDK path): PASS
+- SDK mock audits (GameplayAPI and LoadingAPI exact counts): PASS
+- Offline fallback (SDK unavailable timeout/rejection): PASS
+- Save payload size limits & rate limiting (max 90 requests / 5m): PASS
+- Lifecycle API bindings (pause/resume collision resistance): PASS
+- Zone transitions & Chapter 1 Quests progression: PASS

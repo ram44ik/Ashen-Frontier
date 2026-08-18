@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Ashen Frontier: Expedition</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Canvas will be injected here by the GameEngine -->
+    </div>
+    
+    <!-- Yandex Games SDK -->
+    <script src="/sdk.js"></script>
+
+    <!-- Core Engine Scripts -->
+    <script src="js/platform/YandexGamesAdapter.js"></script>
+    <script src="js/engine/AudioManager.js"></script>
+    <script src="js/engine/LocalizationManager.js"></script>
+    <script src="js/engine/SaveManager.js"></script>
+    <script src="js/engine/InputManager.js"></script>
+    <script src="js/engine/SceneManager.js"></script>
+    <script src="js/engine/GameEngine.js"></script>
+    
+    <!-- Data -->
+    <script src="js/data/ItemDatabase.js"></script>
+    <script src="js/data/QuestDatabase.js"></script>
+    <script src="js/data/DialogueDatabase.js"></script>
+    <script src="js/data/ZoneDatabase.js"></script>
+    
+    <!-- Scenes -->
+    <script src="js/scenes/BootScene.js"></script>
+    <script src="js/scenes/MainMenuScene.js"></script>
+    <script src="js/scenes/GameScene.js"></script>
+    <script src="js/scenes/SettingsScene.js"></script>
+    <script src="js/scenes/PauseScene.js"></script>
+    
+    <!-- Main Entry Point -->
+    <script src="js/main.js"></script>
+</body>
+</html>

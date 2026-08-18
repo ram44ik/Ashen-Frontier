@@ -1,0 +1,6 @@
+{
+  "name": "Ashen Frontier",
+  "description": "HTML5 Top-down RPG",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
